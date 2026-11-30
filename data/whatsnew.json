@@ -2,6 +2,46 @@
   "_help": "The list behind the What's New button, newest first. Add a line at the top each time something big reaches the main site: only what is live there, not what is still on the test site. Lines with the same date show together.",
   "items": [
     {
+      "date": "2026-11-30",
+      "ml": "\"എങ്ങനെ കളിക്കാം?\" എന്ന പുതിയ വഴികാട്ടി (തുടക്കത്തിലും Settings-ലും). കളി നിന്റെ പേര് ചോദിക്കും, ഇടയ്ക്ക് പേര് ചൊല്ലി അഭിനന്ദിക്കും. പേര് ഈ ഫോണിൽ മാത്രം.",
+      "en": "A new 'How to play' guide (on the start screen and in Settings). The game asks your name and now and then cheers for you by name. Your name stays only on this device."
+    },
+    {
+      "date": "2026-11-30",
+      "ml": "പുറത്തെ സ്ഥലങ്ങൾ ഓരോന്നായി തുറക്കും: ഓരോ മുറി തുറക്കുമ്പോഴും ഒരു പുതിയ സ്ഥലം. മുറ്റത്തെ രണ്ട് ബോർഡുകളും വാതിലിലെ ബോർഡുകളും എന്ത് തുറക്കും, എങ്ങോട്ട് പോകണം എന്ന് പറയും.",
+      "en": "Places outside open one by one: each room you open opens a new place. Two boards in the front yard and the boards on the doors show what opens next and the way to go."
+    },
+    {
+      "date": "2026-11-30",
+      "ml": "ബഹിരാകാശ കേന്ദ്രം: ചോദ്യങ്ങൾക്ക് ഉത്തരം നൽകി റോക്കറ്റ് ഉണ്ടാക്കി ചന്ദ്രനിലേക്ക് പറക്കാം, ചന്ദ്രനിൽ ചാടി നടക്കാം, കൊടി നാട്ടാം.",
+      "en": "Space centre: answer questions to build a rocket, fly to the Moon, hop around and plant a flag."
+    },
+    {
+      "date": "2026-11-30",
+      "ml": "വീടിന്റെ പിന്നിലെ കായലിൽ വള്ളംകളി: ഒരു വിഷയം തിരഞ്ഞെടുത്ത് 10 ചോദ്യങ്ങൾ. വേഗത്തിലും ശരിയായും ഉത്തരം നൽകിയാൽ നിന്റെ വള്ളം മുന്നിലെത്തും.",
+      "en": "A snake boat race on the backwater behind the house: pick a subject and answer 10 questions. Quick, right answers make your boat faster."
+    },
+    {
+      "date": "2026-11-30",
+      "ml": "കണക്കുപാർക്ക്: കണക്കുചോദ്യങ്ങൾക്ക് ഉത്തരം നൽകി സീസോ, സ്ലൈഡ്, കറങ്ങുന്ന ഊഞ്ഞാൽ, വെള്ളത്തിലെ സ്ലൈഡ്, ആകാശത്തോണി എന്നിവയിൽ കയറാം.",
+      "en": "Maths Park: answer maths questions to ride the seesaw, slide, merry-go-round, water slide and giant wheel."
+    },
+    {
+      "date": "2026-11-30",
+      "ml": "കാട്ടിലെ ഓരോ ഗേറ്റിനപ്പുറവും ഒരു സർപ്രൈസ്: പൂമ്പാറ്റത്തോട്ടം, തോണിയാത്ര, കണ്ണാടി അക്വേറിയം, വെള്ളച്ചാട്ടവും മഴവില്ലും.",
+      "en": "A surprise behind every forest gate: a butterfly garden, a boat ride, a glass aquarium, and a waterfall with a rainbow."
+    },
+    {
+      "date": "2026-11-30",
+      "ml": "കാഴ്ചപരിമിതിയുള്ള കുട്ടികൾക്ക് അക്സസിബിലിറ്റി മോഡ് (Settings-ൽ): എവിടെയാണ്, അടുത്ത് എന്തുണ്ട് എന്ന് സ്ക്രീൻ റീഡർ പറയും, G അമർത്തി ഒരു സ്ഥലം തിരഞ്ഞെടുത്താൽ അങ്ങോട്ട് നടന്നെത്തും.",
+      "en": "Accessibility mode for children with low vision (in Settings): the screen reader says where you are and what is near, and G lets you pick a place to walk to."
+    },
+    {
+      "date": "2026-11-30",
+      "ml": "ലാപ്ടോപ്പിൽ നിലത്ത് mouse കൊണ്ട് ക്ലിക്ക് ചെയ്താൽ കുട്ടി അവിടേക്ക് നടക്കും.",
+      "en": "On a laptop, click a spot on the floor and the child walks there."
+    },
+    {
       "date": "2026-11-21",
       "ml": "കണക്ക് പാഠപുസ്തകം രണ്ടാം ഭാഗത്തിൽനിന്ന് 363 പുതിയ ചോദ്യങ്ങൾ: ആവർത്തനഗുണനം, സംഖ്യാബന്ധങ്ങൾ, ത്രികോണപ്പരപ്പ്, സമചതുരങ്ങളും മട്ടത്രികോണങ്ങളും, ബീജഗണിതം, ശതമാനം, വിവരചിത്രങ്ങൾ.",
       "en": "363 new questions from Maths textbook part 2: Repeated Multiplication, Number Relations, Area of Triangles, Squares and Right Triangles, Algebra, Percents and Data Pictures."
