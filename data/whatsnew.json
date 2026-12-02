@@ -2,6 +2,11 @@
   "_help": "The list behind the What's New button, newest first. Add a line at the top each time something big reaches the main site: only what is live there, not what is still on the test site. Lines with the same date show together.",
   "items": [
     {
+      "date": "2026-12-02",
+      "ml": "പൊതുവിജ്ഞാനത്തിന് 252 പുതിയ ചോദ്യങ്ങൾ (ബയോ വിഷനിൽ നിന്ന്): കേരളം, ഇന്ത്യ, ലോകം, ശാസ്ത്രം, പ്രധാന ദിനങ്ങൾ, കായികം. ചോദ്യങ്ങൾ മാത്രം മോഡിൽ വിഷയം തിരിച്ച് പരിശീലിക്കാം.",
+      "en": "252 new General Knowledge questions (from Bio-vision): Kerala, India, World, Science, Important days and Sports. Practise them topic by topic in Quiz only mode."
+    },
+    {
       "date": "2026-11-30",
       "ml": "\"എങ്ങനെ കളിക്കാം?\" എന്ന പുതിയ വഴികാട്ടി (തുടക്കത്തിലും Settings-ലും). കളി നിന്റെ പേര് ചോദിക്കും, ഇടയ്ക്ക് പേര് ചൊല്ലി അഭിനന്ദിക്കും. പേര് ഈ ഫോണിൽ മാത്രം.",
       "en": "A new 'How to play' guide (on the start screen and in Settings). The game asks your name and now and then cheers for you by name. Your name stays only on this device."
