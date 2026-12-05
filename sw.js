@@ -17,7 +17,7 @@ const FILES = [
   'data/voice/voice.json', 'data/questions/index.json', 'data/duplicates.json', 'data/whatsnew.json', 'data/a11y-lines.json',
   'assets/fonts/manjari-malayalam-400.woff2', 'assets/fonts/manjari-malayalam-700.woff2',
   'assets/fonts/anek-malayalam-500.woff2', 'assets/fonts/anek-malayalam-700.woff2',
-  'assets/fonts/baloo-chettan-2-latin-500.woff2', 'assets/fonts/baloo-chettan-2-latin-700.woff2',
+  'assets/fonts/baloo-chettan-2-latin-500.woff2', 'assets/fonts/baloo-chettan-2-latin-700.woff2', 'assets/upi-qr.png',
   'assets/fonts/baloo-chettan-2-latin-800.woff2',
 ];
 
