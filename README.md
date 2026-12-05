@@ -239,8 +239,15 @@ tools/
 
 ## 📜 Credits & licences
 
+Magic Home Tour is free and open source. The game's own code and the questions written for this project are under the [MIT License](LICENSE), © 2026 Hamsa Jaisal KP.
+
+**Not covered by the MIT License:** the questions in `data/questions/uss-2025.json` (Kerala Pareeksha Bhavan), `ksta-2026.json` (KSTA), `kpsta-2026.json` (KPSTA), `biovision.json` and `biovision-gk.json` (Bio-vision). They are used in this game with permission; ask the organisation before using them anywhere else.
+
+
 - 3D: [Three.js](https://threejs.org) (MIT licence)
 - Malayalam font: Manjari by Swathanthra Malayalam Computing (SIL Open Font License, see `assets/fonts/OFL-manjari.txt`)
 - New-script (reformed) Malayalam font: Anek Malayalam by Ek Type (SIL Open Font License, see `assets/fonts/OFL-anek-malayalam.txt`)
 - English font: Baloo Chettan 2 by Ek Type (SIL Open Font License, see `assets/fonts/OFL-baloo-chettan-2.txt`)
 - Question sources are listed in the game under **Settings → Credits**.
+- Developed by Hamsa Jaisal KP. Question paper collection and support: the B.Ed teacher trainees of BEM HSS Parappanangadi.
+- Support the project: UPI `hamsajaisal@ybl` (Hamsa Jaisal). Support is never needed to play; the game stays free.

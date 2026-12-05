@@ -41,6 +41,7 @@
         <button id="guide-btn" class="soft-btn small" data-i18n="guideBtn">How to play</button>
         <button id="about-btn" class="soft-btn small" data-i18n="about">About</button>
         <button id="news-btn" class="soft-btn small"><span data-i18n="whatsNew">What's new?</span><span id="news-mark" class="hidden"><span class="sr-only" data-i18n="whatsNewFresh"></span></span></button>
+        <button id="support-btn" class="soft-btn small" data-i18n="supportBtn">Support</button>
       </div>
       <p class="start-stats" id="start-stats"></p>
     </div>
@@ -319,14 +320,40 @@
       <h2 data-i18n="about">About</h2>
       <p data-i18n="aboutGame"></p>
       <p class="about-made" data-i18n="aboutMade"></p>
+      <p data-i18n="aboutHelp"></p>
       <p data-i18n="aboutNotOfficial"></p>
+      <p data-i18n="aboutOpen"></p>
       <p data-i18n="privacy"></p>
       <h3 data-i18n="aboutContact">Contact</h3>
       <p data-i18n="aboutContactNote"></p>
       <a class="big-btn about-link" id="about-telegram" href="https://t.me/Hamsajaisal" target="_blank" rel="noopener" data-i18n="aboutTelegram">Telegram</a>
       <div class="btn-row">
+        <button class="soft-btn" id="about-support" data-i18n="supportBtn"></button>
         <button class="soft-btn" id="about-credits" data-i18n="credits"></button>
         <button class="soft-btn" data-close="about" data-i18n="close"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Support page: for parents and teachers only; nothing in the game depends on it -->
+  <div id="support" class="overlay hidden">
+    <div class="modal-card">
+      <h2 data-i18n="supportTitle">Support my projects</h2>
+      <p class="support-adults" data-i18n="supportAdults"></p>
+      <p data-i18n="supportWhy"></p>
+      <p data-i18n="supportNothingExtra"></p>
+      <h3 data-i18n="supportUpiHead">UPI</h3>
+      <p class="support-upi"><span data-i18n="supportUpiId"></span> <strong id="support-upi-id" lang="en">hamsajaisal@ybl</strong><br><span data-i18n="supportName"></span></p>
+      <div class="btn-row">
+        <button class="soft-btn" id="support-copy" data-i18n="supportCopy">Copy UPI ID</button>
+        <a class="soft-btn touch-only support-pay" id="support-pay" href="upi://pay?pa=hamsajaisal@ybl&amp;pn=Hamsa%20Jaisal&amp;cu=INR" data-i18n="supportPay">Open in a UPI app</a>
+      </div>
+      <p class="support-status" id="support-status" role="status" aria-live="polite"></p>
+      <p class="small-note" data-i18n="supportAnyAmount"></p>
+      <a class="big-btn about-link" id="support-projects" href="https://github.com/hamsajaisal?tab=repositories" target="_blank" rel="noopener" data-i18n="supportProjects">See all my projects</a>
+      <p class="small-note" data-i18n="supportQuestionsNote"></p>
+      <div class="btn-row">
+        <button class="soft-btn" data-close="support" data-i18n="close"></button>
       </div>
     </div>
   </div>

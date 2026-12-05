@@ -351,11 +351,11 @@
   "whatsNew": "🆕 What's new?",
   "whatsNewFresh": "New things added",
   "aboutGame": "Magic Home Tour is a free game for practising for the Kerala USS exam.",
-  "aboutMade": "Made by the UP section B.Ed teacher trainees of BEM HSS Parappanangadi, academic year 2026–27.",
+  "aboutMade": "Developed by Hamsa Jaisal KP.",
   "aboutNotOfficial": "This is not an official game of SCERT or the Pareeksha Bhavan.",
   "aboutContact": "Contact",
   "aboutContactNote": "For parents and teachers: send your suggestions, or tell us about a mistake in a question.",
-  "aboutTelegram": "📨 Message the developers on Telegram",
+  "aboutTelegram": "📨 Message the developer on Telegram",
   "a11yButton": "♿ Mode for children who cannot see",
   "a11ySetting": "Accessibility mode (for children who cannot see the screen)",
   "a11yTitle": "Accessibility mode",
@@ -500,5 +500,22 @@
         "What's new, About, Credits, and starting the game again from the beginning."
       ]
     }
-  ]
+  ],
+  "aboutHelp": "Question paper collection and support: the B.Ed teacher trainees of BEM HSS Parappanangadi.",
+  "aboutOpen": "The game is free and open source: anyone can read its code on GitHub (MIT License). Questions from other organisations are used with their permission and are not part of that licence.",
+  "supportBtn": "❤️ Support (for parents and teachers)",
+  "supportTitle": "Support my projects",
+  "supportAdults": "This page is for parents and teachers. Children, there is nothing for you to do here: this game is free, and it always will be.",
+  "supportWhy": "Magic Home Tour and all my other projects are free and open source, with no ads and no login. I build them in my free time, mostly for schools, for blind and low-vision teachers and students, and for children preparing for exams. If you would like to help keep this work going, your support pays for the AI tools I build with, hosting and test devices.",
+  "supportNothingExtra": "Support does not unlock anything in the game. Every child gets the same game.",
+  "supportUpiHead": "Pay by UPI",
+  "supportUpiId": "UPI ID:",
+  "supportName": "Name: Hamsa Jaisal",
+  "supportCopy": "📋 Copy UPI ID",
+  "supportCopied": "UPI ID copied.",
+  "supportCopyFail": "Could not copy. The UPI ID is hamsajaisal@ybl",
+  "supportPay": "💸 Open in a UPI app",
+  "supportAnyAmount": "Any amount, once or every month, is welcome. Thank you!",
+  "supportProjects": "🧰 See all my projects",
+  "supportQuestionsNote": "Support is for the work of building these tools. The organisations who allowed us to use their questions are not part of it."
 }

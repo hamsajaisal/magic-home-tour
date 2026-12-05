@@ -1009,7 +1009,7 @@ function checkPrompts() {
   if (!prompt && walked > 3 && walked < 4 && !rooms.some((r) => roomState(r.id).unlocked)) setTip(t('goToDoor'));
 }
 
-const PANELS = ['race-pick', 'shop', 'album', 'daily', 'settings', 'credits', 'progress', 'about', 'news', 'guide', 'name-ask', 'a11y-intro', 'a11y-help', 'a11y-goto'];
+const PANELS = ['race-pick', 'shop', 'album', 'daily', 'settings', 'credits', 'progress', 'about', 'support', 'news', 'guide', 'name-ask', 'a11y-intro', 'a11y-help', 'a11y-goto'];
 let a11yMode = null;
 const anyPanelOpen = () => PANELS.some((id) => !$(id).classList.contains('hidden'));
 
@@ -1323,6 +1323,36 @@ function setupUI() {
   $('about-btn').addEventListener('click', openAbout);
   $('settings-about').addEventListener('click', openAbout);
   $('about-credits').addEventListener('click', () => { play('click'); $('credits-btn').click(); });
+  // support page for parents and teachers: opens over the start screen or About
+  const openSupport = () => {
+    play('click');
+    hidePrompt();
+    setControlsEnabled(false);
+    $('support-status').textContent = '';
+    $('support').classList.remove('hidden');
+  };
+  $('support-btn').addEventListener('click', openSupport);
+  $('about-support').addEventListener('click', openSupport);
+  $('support-copy').addEventListener('click', async () => {
+    play('click');
+    const id = $('support-upi-id').textContent;
+    let ok = false;
+    try { await navigator.clipboard.writeText(id); ok = true; } catch { /* old browser or no permission */ }
+    if (!ok) {
+      // older way: select a hidden text box and copy it
+      const box = document.createElement('textarea');
+      box.value = id;
+      box.setAttribute('readonly', '');
+      box.style.cssText = 'position:fixed;left:-9999px;top:0;';
+      document.body.append(box);
+      box.select();
+      try { ok = document.execCommand('copy'); } catch { ok = false; }
+      box.remove();
+      $('support-copy').focus();
+    }
+    // shown under the buttons; the line is aria-live, so screen readers read it too
+    $('support-status').textContent = t(ok ? 'supportCopied' : 'supportCopyFail');
+  });
   $('credits-btn').addEventListener('click', () => {
     const list = $('credits-list');
     list.innerHTML = '';
