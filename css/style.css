@@ -322,3 +322,5 @@ body.touch #tip { bottom: auto; top: 104px; }
   #quiz.docked .quiz-card { width: min(44%, 560px); max-height: 100%; }
 }
 .race-pick-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 12px 0; }
+.support-qr { display: block; width: 200px; height: auto; margin: 6px auto 2px; border-radius: 12px; }
+.support-qr-note { text-align: center; margin-top: 2px !important; }

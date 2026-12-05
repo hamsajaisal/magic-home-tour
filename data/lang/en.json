@@ -517,5 +517,7 @@
   "supportPay": "💸 Open in a UPI app",
   "supportAnyAmount": "Any amount is welcome. Thank you!",
   "supportProjects": "🧰 See all my projects",
-  "supportQuestionsNote": "Support is for the work of building these tools. The organisations who allowed us to use their questions are not part of it."
+  "supportQuestionsNote": "Support is for the work of building these tools. The organisations who allowed us to use their questions are not part of it.",
+  "supportQrAlt": "QR code to pay Hamsa Jaisal K P by UPI. Scan it with any UPI app.",
+  "supportQrNote": "Scan with any UPI app (PhonePe, Google Pay, Paytm…)."
 }
