@@ -1331,6 +1331,10 @@ function setupUI() {
     $('support-status').textContent = '';
     $('support').classList.remove('hidden');
   };
+  // the projects website opens in the game's language
+  const projectsLink = () => { $('support-projects').href = `https://hamsajaisal.github.io/?lang=${lang() === 'ml' ? 'ml' : 'en'}`; };
+  projectsLink();
+  onLangChange(projectsLink);
   $('support-btn').addEventListener('click', openSupport);
   $('about-support').addEventListener('click', openSupport);
   $('support-copy').addEventListener('click', async () => {
